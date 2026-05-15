@@ -1,0 +1,15 @@
+{
+  "hero": {
+    "name": "yasmine atrous ✿",
+    "intro": "AI engineer at Oppy. Building agents and fine-tuning LLMs and SLMs at scale, from multi-agent orchestration in production to training runs that need more than a single GPU."
+  },
+  "hackathons": [
+    { "rank": "1st of 206 teams", "name": "Advanced RAG Hackathon", "where": "Lablab.AI, 2024" },
+    { "rank": "Top 8 of 866 teams", "name": "A2SV Generative AI Hackathon", "where": "Ethiopia, 2023" }
+  ],
+  "ta": {
+    "image": "/certs/ta.jpeg",
+    "heading": "Teaching Assistant · NVIDIA Sessions at MASSAI 2024",
+    "body": "At the Mediterranean and African Summer School on AI (MASSAI 2024, ESPRIT Tunis), I served on the organizing committee and TA'd the NVIDIA workshop track, walking attendees through hands-on labs, debugging their setups, and answering questions across the week."
+  }
+}

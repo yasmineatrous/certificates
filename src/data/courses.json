@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Building RAG Agents with LLMs",
+    "issuer": "NVIDIA Course",
+    "image": null,
+    "skills": ["RAG Pipeline Design", "LLM Orchestration", "Vector Embeddings", "Document Retrieval", "Agent Workflows"],
+    "technologies": ["LangChain", "LLMs", "Vector Databases"],
+    "summary": "Built retrieval-augmented generation agents end to end: wired up LLMs, orchestrated flows with LangChain, embedded and indexed documents, then plugged retrieval back into agent reasoning loops."
+  },
+  {
+    "title": "Data Parallelism: How to Train Deep Learning Models on Multiple GPUs",
+    "issuer": "NVIDIA Course",
+    "image": null,
+    "skills": ["Distributed Training", "Multi-GPU Scaling", "Stochastic Gradient Descent", "Data Parallelism", "Gradient Synchronization"],
+    "technologies": ["PyTorch", "NCCL", "Multi-GPU"],
+    "summary": "Scaled deep learning training across multiple GPUs by parallelizing data, tuning SGD to keep converging at scale, and working through the algorithmic gotchas of synchronizing gradients between workers."
+  },
+  {
+    "title": "Generative AI Explained",
+    "issuer": "NVIDIA Course",
+    "image": null,
+    "skills": ["Generative AI Foundations", "Multimodal AI", "Responsible AI", "AI Safety and Ethics", "LLM Capabilities and Limits"],
+    "technologies": ["LLMs", "Diffusion Models", "GANs", "Multimodal Models"],
+    "summary": "Foundations of generative AI across modalities: what these models can do, where they fall short, and the safety and ethics tradeoffs that come with shipping them. Covers language, vision, audio, and the considerations behind responsible deployment."
+  }
+]

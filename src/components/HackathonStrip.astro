@@ -1,0 +1,70 @@
+---
+interface Hackathon {
+  rank: string;
+  name: string;
+  where: string;
+}
+interface Props {
+  items: Hackathon[];
+}
+const { items } = Astro.props;
+---
+<div class="strip">
+  {items.map((h) => (
+    <div class="entry">
+      <span class="rank-badge">{h.rank}</span>
+      <div class="info">
+        <span class="name">{h.name}</span>
+        <span class="where">{h.where}</span>
+      </div>
+    </div>
+  ))}
+</div>
+
+<style>
+  .strip {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 24px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .entry {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px 10px 10px;
+    background: #161616;
+    border: 1.5px solid #2a2a2a;
+    border-radius: 999px;
+    transition: border-color 180ms ease;
+  }
+  .entry:hover { border-color: #76B900; }
+  .rank-badge {
+    background: #76B900;
+    color: #0a0a0a;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+  .name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.2;
+  }
+  .where {
+    font-size: 11px;
+    color: #a8a8a8;
+    line-height: 1.2;
+  }
+</style>

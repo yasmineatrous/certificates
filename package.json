@@ -1,0 +1,20 @@
+{
+  "name": "portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "thumbs": "node scripts/build-cert-thumbs.mjs",
+    "dev": "astro dev",
+    "build": "npm run thumbs && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/tailwind": "^5.1.0",
+    "astro": "^4.16.0",
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "pdf-to-png-converter": "^3.0.0"
+  }
+}

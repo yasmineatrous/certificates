@@ -1,0 +1,18 @@
+# deps
+node_modules/
+
+# build
+dist/
+.astro/
+
+# brainstorm + planning artifacts (local-only)
+.superpowers/
+docs/superpowers/
+
+# user-source assets (PDFs are private; the rasterized PNGs in public/certs are committed)
+certificates/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

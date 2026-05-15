@@ -1,0 +1,114 @@
+---
+interface Props {
+  image: string;
+  heading: string;
+  body: string;
+}
+const { image, heading, body } = Astro.props;
+---
+<section class="ta">
+  <div class="section-head">
+    <span class="section-mark">✦</span>
+    <h2 class="section-title">teaching</h2>
+  </div>
+  <div class="card">
+    <div class="ta-image">
+      <img src={image} alt={heading} loading="lazy" />
+    </div>
+    <div class="ta-text">
+      <p class="ta-issuer">MASSAI 2024 · ESPRIT Tunis</p>
+      <h3 class="ta-heading">{heading}</h3>
+      <p class="ta-body">{body}</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ta {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 56px 24px 120px;
+  }
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 28px;
+  }
+  .section-mark { color: #76B900; font-size: 22px; }
+  .section-title {
+    font-size: 36px;
+    font-weight: 900;
+    margin: 0;
+    color: #ffffff;
+    letter-spacing: -0.03em;
+    text-transform: lowercase;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 0;
+    background: #161616;
+    border: 2.5px solid #76B900;
+    border-radius: 22px;
+    box-shadow: 8px 8px 0 #76B900;
+    overflow: hidden;
+  }
+  .ta-image {
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    border-right: 2.5px solid #76B900;
+  }
+  .ta-image img {
+    max-width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 4px;
+  }
+  .ta-text {
+    padding: 26px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ta-issuer {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: #76B900;
+    font-weight: 700;
+    margin: 0;
+  }
+  .ta-heading {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+  .ta-body {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #cdcdcd;
+    margin: 6px 0 0 0;
+  }
+  @media (max-width: 720px) {
+    .ta { padding: 40px 18px 80px; }
+    .section-title { font-size: 28px; }
+    .card {
+      grid-template-columns: 1fr;
+      box-shadow: 6px 6px 0 #76B900;
+    }
+    .ta-image {
+      border-right: none;
+      border-bottom: 2.5px solid #76B900;
+    }
+    .ta-image img { max-height: 280px; }
+    .ta-heading { font-size: 20px; }
+    .ta-text { padding: 22px 22px; }
+  }
+</style>

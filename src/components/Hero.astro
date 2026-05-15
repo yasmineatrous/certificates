@@ -1,0 +1,40 @@
+---
+interface Props {
+  name: string;
+  intro: string;
+}
+const { name, intro } = Astro.props;
+---
+<header class="hero">
+  <h1 class="name">{name}</h1>
+  <p class="intro">{intro}</p>
+</header>
+
+<style>
+  .hero {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 120px 24px 24px;
+    text-align: left;
+  }
+  .name {
+    font-size: 84px;
+    font-weight: 900;
+    margin: 0 0 28px 0;
+    letter-spacing: -0.05em;
+    color: #ffffff;
+    line-height: 0.95;
+  }
+  .intro {
+    font-size: 19px;
+    line-height: 1.6;
+    color: #cdcdcd;
+    margin: 0;
+    max-width: 640px;
+  }
+  @media (max-width: 640px) {
+    .hero { padding-top: 72px; }
+    .name { font-size: 52px; }
+    .intro { font-size: 16px; }
+  }
+</style>

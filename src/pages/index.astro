@@ -1,0 +1,28 @@
+---
+import '../styles/global.css';
+import Hero from '../components/Hero.astro';
+import HackathonStrip from '../components/HackathonStrip.astro';
+import Section from '../components/Section.astro';
+import TaSection from '../components/TaSection.astro';
+
+import site from '../data/site.json';
+import certificates from '../data/certificates.json';
+import courses from '../data/courses.json';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>yasmine atrous</title>
+    <meta name="description" content="AI engineer at Oppy. Agents and fine-tuning at scale." />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='28'%3E%E2%9C%BF%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <Hero name={site.hero.name} intro={site.hero.intro} />
+    <HackathonStrip items={site.hackathons} />
+    <Section title="Certificates" items={certificates} />
+    <Section title="Courses" items={courses} />
+    <TaSection image={site.ta.image} heading={site.ta.heading} body={site.ta.body} />
+  </body>
+</html>

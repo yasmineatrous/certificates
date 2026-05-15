@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Introduction to Transformer-Based Natural Language Processing",
+    "issuer": "NVIDIA",
+    "image": "/certs/introduction-to-transformer-based-natural-language.png",
+    "verifyUrl": "https://learn.nvidia.com/certificates?id=9xBWxlrKQiu54BqbZQBGVw",
+    "skills": ["Transformer Architecture", "LLM Fine-Tuning", "Token Classification", "Text Classification", "Summarization", "Question Answering"],
+    "technologies": ["NVIDIA NeMo", "Pre-trained LLMs"],
+    "summary": "Adapted pre-trained transformer LLMs with NVIDIA NeMo to handle core NLP tasks: token and text classification, summarization, and question answering. Hands-on with how transformers wire together as the backbone of modern language models."
+  },
+  {
+    "title": "Fundamentals of Deep Learning",
+    "issuer": "NVIDIA",
+    "image": "/certs/fundementals-of-deep-learning.png",
+    "verifyUrl": "https://learn.nvidia.com/certificates?id=frpUZ1SLSQqAQQTE5hkd_g",
+    "skills": ["Deep Learning", "Neural Network Training", "Data Augmentation", "Transfer Learning", "Model Evaluation"],
+    "technologies": ["PyTorch", "Pandas"],
+    "summary": "Trained deep learning models end to end, from data prep through evaluation. Used data augmentation to push accuracy on limited datasets and applied transfer learning to ship results with far less compute."
+  },
+  {
+    "title": "Building AI-Based Cybersecurity Pipelines",
+    "issuer": "NVIDIA",
+    "image": "/certs/building-ai-based-cybersecurity-pipelines.png",
+    "verifyUrl": "https://learn.nvidia.com/certificates?id=VDVVsk7CRwa6TTz5fvOUxg",
+    "skills": ["Real-Time AI Inference", "Cybersecurity Anomaly Detection", "Digital Fingerprinting", "Sensitive Data Detection", "Streaming ML Pipelines"],
+    "technologies": ["NVIDIA Morpheus", "Triton Inference Server", "RAPIDS", "CLX", "Helm", "Kubernetes"],
+    "summary": "Built Morpheus pipelines that run AI inference on streaming security data at massive scale. Combined Triton-served models for anomalous-behavior profiling, digital fingerprinting, and sensitive-data detection across network and event feeds."
+  },
+  {
+    "title": "Applications of AI for Predictive Maintenance",
+    "issuer": "NVIDIA",
+    "image": "/certs/applications-of-ai-for-predictive-maintenance.png",
+    "verifyUrl": "https://learn.nvidia.com/certificates?id=h08a9-5HQ7-bWtjbCPuxBA",
+    "skills": ["Predictive Maintenance", "Time-Series Forecasting", "Anomaly Detection", "GPU-Accelerated ML"],
+    "technologies": ["RAPIDS", "XGBoost", "Keras", "TensorFlow", "LSTM", "Autoencoders"],
+    "summary": "Built GPU-accelerated time-series pipelines that flag equipment failure before it happens. Combines XGBoost on RAPIDS and LSTM forecasting with autoencoder anomaly detection on raw sensor data."
+  },
+  {
+    "title": "Getting Started with AI on Jetson Nano",
+    "issuer": "NVIDIA",
+    "image": "/certs/getting-started-with-nano-jetson.png",
+    "verifyUrl": "https://learn.nvidia.com/certificates?id=ab72jn7LRtC_lXPzPntnoQ",
+    "skills": ["Edge AI", "Image Classification", "Image Regression", "On-Device Inference", "Computer Vision"],
+    "technologies": ["NVIDIA Jetson Nano", "PyTorch", "JetPack SDK"],
+    "summary": "Trained and deployed a computer vision classifier on the Jetson Nano that identifies trash floating in the sea, running entirely on-device. Covered image classification and regression with live camera input on embedded GPU hardware."
+  }
+]
