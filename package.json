@@ -6,7 +6,7 @@
   "scripts": {
     "thumbs": "node scripts/build-cert-thumbs.mjs",
     "dev": "astro dev",
-    "build": "npm run thumbs && astro build",
+    "build": "astro build",
     "preview": "astro preview"
   },
   "dependencies": {
@@ -14,7 +14,7 @@
     "astro": "^4.16.0",
     "tailwindcss": "^3.4.0"
   },
-  "devDependencies": {
+  "optionalDependencies": {
     "pdf-to-png-converter": "^3.0.0"
   }
 }
