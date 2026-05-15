@@ -22,7 +22,17 @@ async function isFresh(srcPath, outPath) {
 
 async function main() {
   await mkdir(OUT, { recursive: true });
-  const files = await readdir(SRC);
+
+  let files;
+  try {
+    files = await readdir(SRC);
+  } catch (err) {
+    if (err.code === 'ENOENT') {
+      console.log(`source folder "${SRC}" not present (likely a CI build); using committed thumbnails as-is.`);
+      return;
+    }
+    throw err;
+  }
 
   for (const file of files) {
     const { name, ext } = parse(file);
